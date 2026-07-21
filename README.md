@@ -2,7 +2,13 @@
 
 Official website for **XILUME**, an independent hardware brand created by Xilong Chen.
 
-The site introduces the brand and its first product in development: a Mini PCIe dual CAN FD interface.
+The site is structured as an expandable product catalog. It currently includes the brand homepage, a product listing, and a detailed page for the Mini PCIe dual CAN FD interface.
+
+## Pages
+
+- `/` — brand and catalog overview
+- `/products/` — product catalog
+- `/products/mini-pcie-dual-can-fd/` — specifications, technical illustrations, validation plan, and planned documentation
 
 ## Local preview
 
@@ -10,7 +16,7 @@ Open `index.html` directly, or run any static file server from the repository ro
 
 ## GitHub Pages
 
-In the repository settings, open **Pages**, choose **Deploy from a branch**, then select **main** and **/(root)**. The static site does not require a build step.
+The included workflow deploys the static site whenever `main` changes. The repository Pages source is set to **GitHub Actions**.
 
 ## Status
 
