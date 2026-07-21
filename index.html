@@ -2,46 +2,35 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="XILUME creates practical, well-documented electronics for embedded and industrial systems.">
-  <title>XILUME — Useful hardware, carefully made.</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="XILUME develops practical electronic products for embedded and industrial systems.">
+  <title>XILUME — Hardware interfaces for embedded systems</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="XILUME home"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME</span></a>
-      <nav aria-label="Primary navigation"><a href="#product">Product</a><a href="#approach">Approach</a><a href="#about">About</a></nav>
-    </div>
-  </header>
+  <div class="notice-bar"><div class="container">XILUME product catalog · Hardware currently in engineering development</div></div>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="./" aria-label="XILUME home"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME</span></a>
+    <nav aria-label="Primary navigation"><a href="products/">Products</a><a href="#about">About</a><a href="#documentation">Documentation</a></nav>
+  </div></header>
 
   <main>
-    <section class="hero container" id="top">
-      <div class="hero-main">
-        <p class="eyebrow">Independent hardware by Xilong Chen</p>
-        <h1>Useful hardware,<br>carefully made.</h1>
-        <p class="lede">XILUME is an independent electronics brand focused on practical, well-documented tools for embedded and industrial systems.</p>
-        <a class="button" href="#product">View the first product <span>↓</span></a>
-      </div>
-      <aside class="hero-note"><span class="number">01</span><div><strong>FIRST PRODUCT</strong><p>Mini PCIe<br>Dual CAN FD</p></div><span class="status"><i></i> In development</span></aside>
+    <section class="home-hero container">
+      <div><p class="eyebrow">Independent hardware brand</p><h1>Hardware interfaces for embedded systems.</h1><p class="hero-copy">XILUME develops practical electronic products with clear specifications, honest development status, and documentation built for integration.</p><div class="hero-actions"><a class="primary-button" href="products/">Browse products</a><a class="secondary-link" href="#about">About XILUME</a></div></div>
+      <div class="hero-summary"><p class="summary-label">CURRENT DEVELOPMENT</p><img src="images/mini-pcie-can-top.svg" alt="Mini PCIe dual CAN FD engineering concept"><strong>Mini PCIe Dual CAN FD</strong><span>Product 001 · In development</span></div>
     </section>
 
-    <section class="product container section" id="product">
-      <div class="section-label">PRODUCT 01</div>
-      <div class="product-grid">
-        <div class="product-copy"><p class="status-line"><i></i> Hardware in development</p><h2>Mini PCIe<br>Dual CAN FD</h2><p>A compact internal interface intended for embedded computers and industrial systems. The design is currently moving through schematic and electrical validation.</p></div>
-        <div class="product-panel" aria-label="Product summary"><div class="panel-head"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME / 01</span></div><div class="channel-row"><span>CHANNEL A</span><b>CAN FD</b></div><div class="channel-row"><span>CHANNEL B</span><b>CAN FD</b></div><div class="panel-foot">MINI PCIE INTERFACE · ENGINEERING SAMPLE</div></div>
-      </div>
-      <dl class="specs"><div><dt>FORM FACTOR</dt><dd>Mini PCIe</dd></div><div><dt>INTERFACES</dt><dd>2 × CAN FD</dd></div><div><dt>INTENDED USE</dt><dd>Embedded + industrial</dd></div><div><dt>STATUS</dt><dd>Electrical design</dd></div></dl>
-      <p class="disclaimer">Final specifications, compatibility, pricing, and availability will be published after hardware validation.</p>
-    </section>
+    <section class="catalog-section"><div class="container section-space">
+      <div class="title-row"><div><p class="section-label">PRODUCT CATALOG</p><h2>Products</h2></div><a href="products/">View all products <span>→</span></a></div>
+      <div class="product-list"><a class="product-card" href="products/mini-pcie-dual-can-fd/"><div class="product-thumb"><img src="images/mini-pcie-can-top.svg" alt="Mini PCIe dual CAN FD engineering concept"></div><div class="product-card-body"><div class="product-meta"><span>Communication interfaces</span><span class="status-badge"><i></i>In development</span></div><h3>Mini PCIe Dual CAN FD Interface</h3><p>An internal dual-channel CAN FD interface for embedded computers and industrial PCs.</p><ul><li>Mini PCIe</li><li>2 × CAN FD</li><li>Internal interface</li></ul></div><span class="card-arrow" aria-hidden="true">→</span></a></div>
+    </div></section>
 
-    <section class="approach" id="approach"><div class="container section"><div class="section-label">APPROACH</div><div class="section-heading"><h2>Simple standards.<br>Serious execution.</h2><p>A small brand should earn trust through the work itself.</p></div><div class="principles"><article><span>01</span><h3>Start with a real need</h3><p>Build around a specific problem instead of adding unnecessary features.</p></article><article><span>02</span><h3>Validate every claim</h3><p>Test the hardware before turning specifications into promises.</p></article><article><span>03</span><h3>Document the product</h3><p>Treat setup, compatibility, and support information as part of the design.</p></article></div></div></section>
+    <section class="container section-space info-section" id="documentation"><div class="title-row compact"><div><p class="section-label">FOR INTEGRATORS</p><h2>Information that belongs with the hardware.</h2></div></div><div class="info-grid"><article><h3>Specifications</h3><p>Published parameters distinguish confirmed values from items still under validation.</p></article><article><h3>Integration guides</h3><p>Pinout, installation, compatibility, and software information will live with each product.</p></article><article><h3>Development status</h3><p>Product pages show the current engineering stage and do not imply availability before launch.</p></article></div></section>
 
-    <section class="about container section" id="about"><div class="section-label">ABOUT</div><div class="about-grid"><h2>Created independently.<br>Built for the long term.</h2><div><p>XILUME is the independent hardware brand of <strong>Xilong Chen</strong>. Each product is developed from idea through schematic, PCB, firmware, testing, and documentation.</p><p>The first CAN interface is a starting point—not the limit of the brand. Future work may include interface hardware, bench tools, and embedded products.</p></div></div></section>
+    <section class="about-section" id="about"><div class="container about-grid"><div><p class="section-label">ABOUT XILUME</p><h2>An independent product brand, built one useful device at a time.</h2></div><div><p>XILUME is created by <strong>Xilong Chen</strong> to develop electronic products from idea through schematic, PCB, firmware, validation, and documentation.</p><p>The catalog is designed to grow across communication interfaces, development tools, and embedded hardware—not around a single technology.</p></div></div></section>
   </main>
 
-  <footer><div class="container footer-inner"><div class="brand"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME</span></div><p>Ideas, given form.</p><p>© 2026 XILUME · Xilong Chen</p></div></footer>
+  <footer><div class="container footer-grid"><div><div class="brand footer-brand"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME</span></div><p>Independent electronic products by Xilong Chen.</p></div><div><h3>Products</h3><a href="products/mini-pcie-dual-can-fd/">Mini PCIe Dual CAN FD</a></div><div><h3>Company</h3><a href="#about">About XILUME</a><a href="#documentation">Documentation</a></div></div><div class="container footer-bottom"><span>© 2026 XILUME</span><span>Created by Xilong Chen</span></div></footer>
 </body>
 </html>
