@@ -24,8 +24,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Prepare static site
         run: |
-          mkdir _site
+          mkdir -p _site
           cp index.html styles.css favicon.svg .nojekyll _site/
+          cp -R products images _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
