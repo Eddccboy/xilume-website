@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="XILUME develops practical electronic modules, programmed controllers, and future embedded hardware products.">
-  <title>XILUME — Practical electronics for real systems</title>
+  <meta name="description" content="XILUME develops embedded interface hardware for CAN FD, RS-485, smart-battery, and future industrial computing systems.">
+  <title>XILUME — Embedded interfaces built for integration</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20260722-2">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://eddccboy.github.io/xilume-website/">
   <meta property="og:site_name" content="XILUME">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="XILUME — Practical electronics for real systems">
-  <meta property="og:description" content="XILUME develops practical electronic modules, programmed controllers, and future embedded hardware products.">
+  <meta property="og:title" content="XILUME — Embedded interfaces built for integration">
+  <meta property="og:description" content="Embedded interface hardware for CAN FD, RS-485, smart-battery, and future industrial computing systems.">
   <meta property="og:url" content="https://eddccboy.github.io/xilume-website/">
   <meta property="og:image" content="https://eddccboy.github.io/xilume-website/images/interface-conversion-hero.webp">
   <meta name="twitter:card" content="summary_large_image">
@@ -46,56 +46,107 @@
   </script>
 </head>
 <body>
-  <div class="notice-bar"><div class="container">XILUME product catalog · Engineering status is shown on every product</div></div>
+  <div class="notice-bar"><div class="container notice-inner"><span>Embedded interface hardware</span><span>CAN FD · RS-485 · Smart battery</span></div></div>
+
   <header class="site-header"><div class="container header-inner">
     <a class="brand" href="./" aria-label="XILUME home"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME</span></a>
-    <nav aria-label="Primary navigation"><a href="products/">Products</a><a href="products/interface-conversion/">Interface Conversion</a><a href="#documentation">Documentation</a><a href="contact/">Contact</a><a class="nav-finder" href="#product-areas">Product areas</a></nav>
+    <nav aria-label="Primary navigation"><a href="products/">Products</a><a href="products/interface-conversion/">Solutions</a><a href="#engineering">Engineering</a><a href="#company">Company</a><a class="nav-finder" href="contact/">Contact sales</a></nav>
   </div></header>
 
   <main>
-    <section class="home-hero">
-      <img class="hero-photo" src="images/interface-conversion-hero.webp" alt="Electronics development and interface testing on a workbench">
-      <div class="hero-shade"></div>
-      <div class="container hero-inner"><div class="hero-copy-block">
-        <p class="eyebrow">INDEPENDENT ELECTRONICS BY XILONG CHEN</p>
-        <h1>Practical electronics for real systems.</h1>
-        <p>Tested modules and programmed controllers for embedded, industrial, and future computing hardware.</p>
-        <div class="hero-actions"><a class="primary-button" href="#product-areas">Browse product areas</a><a class="secondary-button" href="contact/">Contact sales</a></div>
-      </div></div>
-      <span class="image-note">Engineering application image · not a production product</span>
-    </section>
-
-    <section class="container section-space" id="product-areas">
-      <div class="section-head"><div><p class="section-label">PRODUCT AREAS</p><h2>Browse by what you are building.</h2></div><a href="products/">View full catalog →</a></div>
-      <div class="area-directory-grid">
-        <a class="product-area-card active-area" href="products/interface-conversion/">
-          <div class="product-area-media"><img src="images/interface-conversion-hero.webp" alt="Interface conversion electronics application"><span class="area-count">3 product families</span></div>
-          <div class="product-area-copy"><span class="area-state">AVAILABLE AREA</span><h3>Interface &amp; Protocol Conversion</h3><p>Connect computers and embedded hosts to CAN FD, RS-485, and smart-battery systems.</p><strong>Explore products and finder →</strong></div>
-        </a>
-        <article class="product-area-card planned-area">
-          <div class="product-area-media motherboard-scene" aria-label="Illustrated embedded motherboard product area">
-            <div class="motherboard-board"><i></i><i></i><i></i><i></i><span>CPU</span><b>RAM</b></div>
-            <span class="area-count planned">Future area</span>
-          </div>
-          <div class="product-area-copy"><span class="area-state planned">IN PREPARATION</span><h3>Embedded &amp; Industrial Motherboards</h3><p>Future computing boards, carrier boards, and system-level embedded hardware.</p><strong>Products will be added here</strong></div>
-        </article>
+    <section class="corporate-hero">
+      <div class="container corporate-hero-grid">
+        <div class="corporate-hero-copy">
+          <p class="eyebrow">EMBEDDED INTERFACE HARDWARE</p>
+          <h1>Interfaces built for real integration.</h1>
+          <p class="hero-lede">XILUME develops communication modules and controller designs that connect computers and embedded hosts to CAN FD, RS-485, and smart-battery systems.</p>
+          <div class="hero-actions"><a class="primary-button" href="products/interface-conversion/">Explore interface products</a><a class="secondary-button" href="products/interface-conversion/#finder">Find the right interface</a></div>
+        </div>
+        <div class="corporate-hero-media">
+          <img src="images/interface-conversion-hero.webp" alt="Embedded interface hardware development and validation workbench">
+          <p><strong>Development and validation</strong><span>Hardware, firmware, host software, and integration documentation</span></p>
+        </div>
       </div>
     </section>
 
-    <section class="family-section"><div class="container section-space">
-      <div class="section-head"><div><p class="section-label">CURRENT PRODUCTS</p><h2>See the purpose before the protocol.</h2></div><a href="products/interface-conversion/">Open conversion area →</a></div>
-      <div class="family-grid purpose-grid">
-        <a class="family-card" href="products/usb-dual-can-fd/"><div class="family-visual diagram"><div class="visual-flow"><span class="visual-device">PC / HOST</span><span class="visual-wire"></span><span class="visual-controller">CTRL</span><span class="visual-wire"></span><span class="visual-targets"><span class="visual-target">CAN FD 1</span><span class="visual-target">CAN FD 2</span></span></div></div><div class="family-body"><span class="use-label">CONNECT TWO VEHICLE OR MACHINE NETWORKS</span><h3>Dual CAN FD Interface</h3><p>Use a computer or embedded host to communicate with two independent CAN / CAN FD buses.</p><div class="family-meta"><span>USB / Mini PCIe · Module + IC</span><span class="status">Engineering</span></div></div></a>
-        <a class="family-card" href="products/usb-canfd-rs485/"><div class="family-visual diagram"><div class="visual-flow"><span class="visual-device">PC / HOST</span><span class="visual-wire"></span><span class="visual-controller">CTRL</span><span class="visual-wire"></span><span class="visual-targets"><span class="visual-target">2 × CAN FD</span><span class="visual-target">2 × RS-485</span></span></div></div><div class="family-body"><span class="use-label">CONTROL FOUR INDUSTRIAL BUSES</span><h3>CAN FD + RS-485 Interface</h3><p>Connect CAN FD equipment and RS-485 devices to the same host through one design.</p><div class="family-meta"><span>USB / Mini PCIe · Module + IC</span><span class="status">Engineering</span></div></div></a>
-        <a class="family-card" href="products/usb-smbus/"><div class="family-visual battery-visual"><img src="images/smbus-application.webp" alt="Computer reading information from a smart battery"><div class="battery-overlay"><span>SMART BATTERY</span><strong>82%</strong><small>Voltage · Capacity · Health</small></div><span class="image-note">Application image</span></div><div class="family-body"><span class="use-label">DISPLAY BATTERY LEVEL AND HEALTH</span><h3>Smart Battery Data Reader</h3><p>Read battery percentage, voltage, temperature, capacity, and status on a computer.</p><div class="family-meta"><span>USB ↔ SMBus · Module + IC</span><span class="status">Engineering</span></div></div></a>
+    <section class="capability-bar" aria-label="XILUME engineering scope"><div class="container capability-bar-grid"><span>Hardware design</span><span>Embedded firmware</span><span>PC control software</span><span>Integration documentation</span></div></section>
+
+    <section class="container corporate-section" id="product-areas">
+      <div class="corporate-section-head">
+        <div><p class="section-label">PRODUCT PORTFOLIO</p><h2>Interface products organized around the system you need to connect.</h2></div>
+        <p>Start with the application, then choose the protocol and hardware format. Every product page shows its current engineering status.</p>
       </div>
-    </div></section>
 
-    <section class="container section-space" id="documentation"><div class="section-head"><div><p class="section-label">DOCUMENTATION</p><h2>Everything needed to integrate.</h2></div></div><div class="info-strip"><article><strong>Module documentation</strong><p>Pinout, installation, compatibility, and test status.</p></article><article><strong>Controller datasheets</strong><p>Functional pinout, electrical requirements, protocol, and reference schematic.</p></article><article><strong>Clear product status</strong><p>Planned, engineering, and validated products are identified separately.</p></article></div></section>
+      <article class="portfolio-feature">
+        <div class="portfolio-feature-media"><img src="images/interface-conversion-hero.webp" alt="Interface and protocol conversion application"></div>
+        <div class="portfolio-feature-copy">
+          <div class="portfolio-kicker"><span>01</span><span>ACTIVE PRODUCT AREA</span></div>
+          <h3>Interface &amp; Protocol Conversion</h3>
+          <p>Connect a PC or embedded host to the communication buses used by vehicles, machines, battery systems, and industrial equipment.</p>
+          <ul>
+            <li><span>CAN / CAN FD</span><strong>Two independent high-speed networks</strong></li>
+            <li><span>RS-485</span><strong>Industrial serial devices and controllers</strong></li>
+            <li><span>Smart battery</span><strong>Battery level, voltage, capacity, and status</strong></li>
+          </ul>
+          <a class="text-link" href="products/interface-conversion/">View products and selection tool <span>→</span></a>
+        </div>
+      </article>
 
-    <section class="about-section" id="about"><div class="container about-grid"><div><p class="section-label">ABOUT XILUME</p><h2>Independent electronics for embedded systems.</h2></div><div><p>XILUME is created by <strong>Xilong Chen</strong> to develop products from schematic and PCB through firmware, testing, and documentation.</p><p>The catalog is designed to grow across interface conversion, embedded motherboards, battery systems, control, and future hardware tools.</p></div></div></section>
+      <div class="roadmap-row">
+        <div><span>02</span><div><p class="section-label">PRODUCT AREA IN DEVELOPMENT</p><h3>Embedded &amp; Industrial Motherboards</h3></div></div>
+        <p>Computing boards, carrier boards, and system-level embedded hardware will be added as designs progress through validation.</p>
+      </div>
+    </section>
+
+    <section class="product-line-section">
+      <div class="container corporate-section">
+        <div class="corporate-section-head compact-head">
+          <div><p class="section-label">CURRENT PRODUCT FAMILIES</p><h2>Choose by application.</h2></div>
+          <a class="text-link" href="products/">View full catalog <span>→</span></a>
+        </div>
+
+        <div class="product-line-table" role="list">
+          <a class="product-line-row" href="products/usb-dual-can-fd/" role="listitem">
+            <div class="product-line-name"><span class="line-number">01</span><div><h3>Dual CAN FD Interface</h3><p>Connect one host to two independent CAN or CAN FD networks.</p></div></div>
+            <div class="line-spec"><span>INTERFACES</span><strong>2 × CAN FD</strong></div>
+            <div class="line-spec"><span>FORMATS</span><strong>USB · Mini PCIe · Controller IC</strong></div>
+            <div class="line-status">Engineering</div><b class="line-arrow">→</b>
+          </a>
+          <a class="product-line-row" href="products/usb-canfd-rs485/" role="listitem">
+            <div class="product-line-name"><span class="line-number">02</span><div><h3>CAN FD + RS-485 Interface</h3><p>Control CAN FD and RS-485 equipment from the same host.</p></div></div>
+            <div class="line-spec"><span>INTERFACES</span><strong>2 × CAN FD · 2 × RS-485</strong></div>
+            <div class="line-spec"><span>FORMATS</span><strong>USB · Mini PCIe · Controller IC</strong></div>
+            <div class="line-status">Engineering</div><b class="line-arrow">→</b>
+          </a>
+          <a class="product-line-row" href="products/usb-smbus/" role="listitem">
+            <div class="product-line-name"><span class="line-number">03</span><div><h3>Smart Battery Data Reader</h3><p>Display battery percentage, voltage, temperature, capacity, and health on a computer.</p></div></div>
+            <div class="line-spec"><span>INTERFACES</span><strong>USB ↔ SMBus</strong></div>
+            <div class="line-spec"><span>FORMATS</span><strong>USB module · Controller IC</strong></div>
+            <div class="line-status">Engineering</div><b class="line-arrow">→</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="engineering-section" id="engineering">
+      <div class="container engineering-grid">
+        <div><p class="section-label">ENGINEERING APPROACH</p><h2>One product, developed as a complete system.</h2></div>
+        <div class="engineering-points">
+          <article><span>01</span><div><h3>Hardware</h3><p>Schematic, PCB, protection, transceivers, connectors, and production considerations.</p></div></article>
+          <article><span>02</span><div><h3>Firmware</h3><p>USB communication, protocol control, error handling, and device configuration.</p></div></article>
+          <article><span>03</span><div><h3>Host software</h3><p>Practical control and test tools for setup, transmission, monitoring, and diagnostics.</p></div></article>
+          <article><span>04</span><div><h3>Documentation</h3><p>Pinouts, electrical requirements, compatibility, integration notes, and test status.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container corporate-section" id="documentation">
+      <div class="documentation-grid"><div><p class="section-label">DOCUMENTATION</p><h2>Technical information that supports integration.</h2></div><div class="documentation-list"><p><strong>Module documentation</strong><span>Pinout, installation, compatibility, and test status.</span></p><p><strong>Controller information</strong><span>Functional pinout, electrical requirements, protocol, and reference schematic.</span></p><p><strong>Product status</strong><span>Planned, engineering, and validated products are identified separately.</span></p></div></div>
+    </section>
+
+    <section class="company-section" id="company"><div class="container company-grid"><div><p class="section-label">ABOUT XILUME</p><h2>Focused on useful embedded electronics.</h2></div><div><p>XILUME is an independent hardware brand created by <strong>Xilong Chen</strong>. Products are developed across hardware, firmware, software, testing, and documentation.</p><div class="company-actions"><a class="primary-button" href="contact/">Contact sales</a><a class="text-link" href="products/">Browse all products <span>→</span></a></div></div></div></section>
   </main>
 
-  <footer><div class="container footer-grid"><div><div class="brand footer-brand"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME</span></div><p>Independent electronic products by Xilong Chen.</p></div><div><h3>Products</h3><a href="products/">All product areas</a><a href="products/interface-conversion/">Interface Conversion</a><a href="products/interface-conversion/#finder">Conversion finder</a></div><div><h3>Company</h3><a href="#about">About XILUME</a><a href="#documentation">Documentation</a><a href="contact/">Contact</a></div><div><h3>Sales</h3><p>Eddie Chen</p><a href="tel:+16573459435">+1 (657) 345-9435</a><a href="mailto:echen070301@gmail.com">echen070301@gmail.com</a></div></div><div class="container footer-bottom"><span>© 2026 XILUME</span><span>Manufactured in China · Sales contact: Eddie Chen</span></div></footer>
+  <footer><div class="container footer-grid"><div><div class="brand footer-brand"><span class="brand-mark" aria-hidden="true"><i class="arm nw"></i><i class="arm ne"></i><i class="arm sw"></i><i class="arm se"></i><i class="core"></i></span><span>XILUME</span></div><p>Embedded interface hardware and future industrial computing products.</p></div><div><h3>Products</h3><a href="products/">All product areas</a><a href="products/interface-conversion/">Interface Conversion</a><a href="products/interface-conversion/#finder">Product finder</a></div><div><h3>Company</h3><a href="#company">About XILUME</a><a href="#engineering">Engineering</a><a href="#documentation">Documentation</a></div><div><h3>Sales</h3><p>Eddie Chen</p><a href="tel:+16573459435">+1 (657) 345-9435</a><a href="mailto:echen070301@gmail.com">echen070301@gmail.com</a></div></div><div class="container footer-bottom"><span>© 2026 XILUME</span><span>Manufactured in China · Sales: Eddie Chen</span></div></footer>
 </body>
 </html>
