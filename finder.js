@@ -27,8 +27,8 @@
       id: "smbus",
       hosts: ["usb"],
       target: "smbus",
-      title: "USB ↔ SMBus Smart Battery",
-      summary: "Read SBS-compatible battery data through a simple USB connection.",
+      title: "USB ↔ Smart Battery Data (SMBus)",
+      summary: "Display battery level, voltage, temperature, capacity, cycle count, and status through USB.",
       href: "products/usb-smbus/",
       module: { name: "USB SMBus Battery Reader Module", status: "In development", href: "products/usb-smbus/#module" },
       controller: { name: "USB SMBus Controller IC", status: "In development", href: "products/usb-smbus/#controller" }
