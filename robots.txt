@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eddccboy.github.io/xilume-website/sitemap.xml
