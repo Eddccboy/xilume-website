@@ -401,3 +401,51 @@ body { font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe U
   .product-area-copy { padding:23px; }
   .family-card p,.purpose-grid .family-card p { min-height:0; }
 }
+
+/* Helpful interaction feedback without decorative motion */
+.choice-button { position:relative; }
+.result-option b,.format-card > b { transition:transform .16s ease; }
+.product-area-media > img,.family-visual > img { transition:transform .22s ease; }
+
+@media (hover:hover) and (pointer:fine) {
+  .choice-button[data-help]::after {
+    content:attr(data-help);
+    position:absolute;
+    top:calc(100% + 8px);
+    left:50%;
+    z-index:60;
+    width:210px;
+    padding:9px 11px;
+    color:#f5f8fa;
+    border:1px solid #365268;
+    background:#173247;
+    box-shadow:0 7px 18px rgba(16,39,55,.18);
+    font-size:11px;
+    font-weight:500;
+    line-height:1.45;
+    text-align:left;
+    opacity:0;
+    pointer-events:none;
+    transform:translate(-50%,-3px);
+    transition:opacity .14s ease,transform .14s ease;
+  }
+  .choice-grid > .choice-button:first-child::after { left:0; transform:translate(0,-3px); }
+  .choice-grid > .choice-button:last-child::after { right:0; left:auto; transform:translate(0,-3px); }
+  .choice-button[data-help]:hover::after,.choice-button[data-help]:focus-visible::after { opacity:1; transform:translate(-50%,0); }
+  .choice-grid > .choice-button:first-child:hover::after,.choice-grid > .choice-button:first-child:focus-visible::after,
+  .choice-grid > .choice-button:last-child:hover::after,.choice-grid > .choice-button:last-child:focus-visible::after { transform:translate(0,0); }
+
+  a.product-area-card,.family-card,.format-card,.result-option { transition:border-color .16s ease,box-shadow .16s ease,background .16s ease,transform .16s ease; }
+  a.product-area-card:hover,.family-card:hover { transform:translateY(-2px); box-shadow:0 9px 24px rgba(24,50,72,.10); }
+  a.product-area-card:hover .product-area-media > img,.family-card:hover .family-visual > img { transform:scale(1.018); }
+  a.product-area-card:hover h3,.family-card:hover h3 { color:var(--blue); }
+  .format-card:hover,.result-option:hover { border-color:#86a7c2; background:#f7fbfe; box-shadow:0 6px 16px rgba(24,50,72,.07); }
+  .format-card:hover > b,.result-option:hover b { transform:translateX(3px); }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .result-option b,.format-card > b,.product-area-media > img,.family-visual > img,
+  a.product-area-card,.family-card,.format-card,.result-option { transition:none; }
+  a.product-area-card:hover,.family-card:hover { transform:none; }
+  a.product-area-card:hover .product-area-media > img,.family-card:hover .family-visual > img { transform:none; }
+}

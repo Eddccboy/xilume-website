@@ -4,34 +4,54 @@
 
   const solutions = [
     {
-      id: "canfd",
-      hosts: ["usb", "mini-pcie"],
+      id: "usb-canfd",
+      host: "usb",
       target: "canfd",
       title: "USB ↔ Dual CAN FD",
-      summary: "Two independent CAN / CAN FD channels for embedded and industrial systems.",
+      summary: "Connect by USB to two independent CAN / CAN FD channels.",
       href: "products/usb-dual-can-fd/",
-      module: { name: "Mini PCIe Dual CAN FD Module", status: "In development", href: "products/mini-pcie-dual-can-fd/" },
-      controller: { name: "USB to Dual CAN FD Controller IC", status: "Planned", href: "products/usb-dual-can-fd/#controller" }
+      module: { name: "USB Dual CAN FD Adapter", description: "USB-connected hardware", status: "In development", href: "products/usb-dual-can-fd/#module" },
+      controller: { name: "USB to Dual CAN FD Controller IC", description: "Programmed controller for your PCB", status: "Planned", href: "products/usb-dual-can-fd/#controller" }
     },
     {
-      id: "canfd-rs485",
-      hosts: ["usb", "mini-pcie"],
+      id: "mini-pcie-canfd",
+      host: "mini-pcie",
+      target: "canfd",
+      title: "Mini PCIe (USB) ↔ Dual CAN FD",
+      summary: "Add two CAN / CAN FD channels through USB signals in a compatible Mini PCIe slot.",
+      href: "products/mini-pcie-dual-can-fd/",
+      module: { name: "Mini PCIe Dual CAN FD Module", description: "USB-based Mini PCIe hardware", status: "In development", href: "products/mini-pcie-dual-can-fd/" },
+      controller: { name: "Dual CAN FD Controller IC", description: "Programmed controller for a custom Mini PCIe PCB", status: "Planned", href: "products/usb-dual-can-fd/#controller" }
+    },
+    {
+      id: "usb-canfd-rs485",
+      host: "usb",
       target: "canfd-rs485",
       title: "USB ↔ Dual CAN FD + Dual RS-485",
-      summary: "One internal interface for two CAN FD networks and two RS-485 buses.",
+      summary: "Connect by USB to two CAN FD networks and two RS-485 buses.",
       href: "products/usb-canfd-rs485/",
-      module: { name: "Mini PCIe CAN FD + RS-485 Module", status: "In development", href: "products/usb-canfd-rs485/#module" },
-      controller: { name: "CAN FD + RS-485 Controller IC", status: "Planned", href: "products/usb-canfd-rs485/#controller" }
+      module: { name: "USB Dual CAN FD + Dual RS-485 Adapter", description: "USB-connected hardware", status: "In development", href: "products/usb-canfd-rs485/#module" },
+      controller: { name: "USB CAN FD + RS-485 Controller IC", description: "Programmed controller for your PCB", status: "Planned", href: "products/usb-canfd-rs485/#controller" }
     },
     {
-      id: "smbus",
-      hosts: ["usb"],
+      id: "mini-pcie-canfd-rs485",
+      host: "mini-pcie",
+      target: "canfd-rs485",
+      title: "Mini PCIe (USB) ↔ Dual CAN FD + Dual RS-485",
+      summary: "Add two CAN FD and two RS-485 channels through USB signals in a compatible Mini PCIe slot.",
+      href: "products/usb-canfd-rs485/",
+      module: { name: "Mini PCIe Dual CAN FD + Dual RS-485 Module", description: "USB-based Mini PCIe hardware", status: "In development", href: "products/usb-canfd-rs485/#module" },
+      controller: { name: "CAN FD + RS-485 Controller IC", description: "Programmed controller for a custom Mini PCIe PCB", status: "Planned", href: "products/usb-canfd-rs485/#controller" }
+    },
+    {
+      id: "usb-smbus",
+      host: "usb",
       target: "smbus",
       title: "USB ↔ Smart Battery Data (SMBus)",
       summary: "Display battery level, voltage, temperature, capacity, cycle count, and status through USB.",
       href: "products/usb-smbus/",
-      module: { name: "USB SMBus Battery Reader Module", status: "In development", href: "products/usb-smbus/#module" },
-      controller: { name: "USB SMBus Controller IC", status: "In development", href: "products/usb-smbus/#controller" }
+      module: { name: "USB SMBus Battery Reader Module", description: "USB-connected battery reader", status: "In development", href: "products/usb-smbus/#module" },
+      controller: { name: "USB SMBus Controller IC", description: "Programmed controller for your PCB", status: "In development", href: "products/usb-smbus/#controller" }
     }
   ];
 
@@ -52,7 +72,7 @@
         button.setAttribute("aria-pressed", String(state[group] === button.dataset.choice));
       });
 
-      const solution = solutions.find((item) => item.target === state.target && item.hosts.includes(state.host));
+      const solution = solutions.find((item) => item.target === state.target && item.host === state.host);
       if (!solution) {
         result.innerHTML = `<div class="result-path"><span class="path-node">${label(state.host)}</span><span class="path-line"></span><span class="path-node">${label(state.target)}</span></div><div class="result-content"><div class="result-top"><div><h3>No current match</h3><p>Choose another interface or contact sales for a custom integration.</p></div></div></div>`;
         return;
@@ -61,7 +81,7 @@
       const formats = state.format === "both" ? ["module", "controller"] : [state.format];
       const options = formats.map((type) => {
         const item = solution[type];
-        return `<a class="result-option" href="${resolveHref(root,item.href)}"><div><strong>${item.name}</strong><span>${type === "module" ? "Ready-to-integrate hardware" : "Programmed controller for your PCB"} · ${item.status}</span></div><b>→</b></a>`;
+        return `<a class="result-option" href="${resolveHref(root,item.href)}"><div><strong>${item.name}</strong><span>${item.description} · ${item.status}</span></div><b>→</b></a>`;
       }).join("");
 
       result.innerHTML = `<div class="result-path"><span class="path-node">${label(state.host)}</span><span class="path-line"></span><span class="path-node">${label(state.target)}</span></div><div class="result-content"><div class="result-top"><div><h3><a href="${resolveHref(root,solution.href)}">${solution.title}</a></h3><p>${solution.summary}</p></div><span class="status">Product family</span></div><div class="result-options">${options}</div></div>`;
